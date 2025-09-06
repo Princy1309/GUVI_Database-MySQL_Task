@@ -1,0 +1,41 @@
+package JDBC;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+public class InsertRecord {
+
+	public static void main(String[] args) throws SQLException {
+		
+		
+		Connection con = null;
+		
+		try {
+			
+			Class.forName("com.mysql.cj.jdbc.Driver");
+			con=DriverManager.getConnection("jdbc:mysql://localhost:3306/guvi","root","Princy!8825");
+			PreparedStatement stmt = con.prepareStatement("insert into employee values (?, ?, ?, ?)");
+			
+			stmt.setInt(1, 101);
+			stmt.setString(2, "Jenny");
+			stmt.setInt(3, 25);
+			stmt.setInt(4, 10000);
+			
+			stmt.executeUpdate();
+			
+			System.out.println(stmt);
+			stmt.close();
+			con.close();
+			
+		}catch(Exception e) {
+			e.printStackTrace();
+		}
+		
+		
+		
+		
+		
+	}
+}

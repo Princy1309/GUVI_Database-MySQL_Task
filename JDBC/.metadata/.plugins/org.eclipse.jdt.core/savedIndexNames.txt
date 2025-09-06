@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+E:\GUVI_Tasks\GUVI_Database MySQL_Task\JDBC\.metadata\.plugins\org.eclipse.jdt.core
+2506192191.index
+827210303.index
+1865797976.index
